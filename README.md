@@ -1,4 +1,4 @@
-# 💫Hi 👋 I'm Shivpujan
+# 💫Hi 👋 I'm Shiva (Shivpujan Kumar)
 I'm currently pursuing my B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning at Sandip University.
 
 
